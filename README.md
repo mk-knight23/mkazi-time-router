@@ -1,3 +1,5 @@
+![mkazi-time-router — project banner](assets/banner.svg)
+
 # MK Router — mkazi.live
 
 [![Live](https://img.shields.io/badge/live-mkazi.live-10b981?style=flat-square)](https://mkazi.live)
@@ -80,3 +82,8 @@ npm test        # Cloudflare Worker unit tests (vitest + @cloudflare/vitest-pool
 ## Stable professional profile and discovery
 
 `/about` serves the same public biography for all visitors on both router runtimes. `/robots.txt`, `/sitemap.xml`, `/llms.txt` and `/llms-full.txt` are served locally, independently of the hourly portfolio rotation. Portrait and portfolio links use the branded subdomains. The optional text summaries do not guarantee inclusion in AI answers.
+
+
+## Preview
+
+![mkazi-time-router live screenshot](assets/screenshots/mkazi-time-router.png)
